@@ -1,0 +1,1191 @@
+[
+  {
+    "recruiter_id": "recr-94665c4b",
+    "character_name": "Melissa Foster",
+    "actor_name": "Melissa Joan Hart",
+    "show": "21 Jump Street",
+    "category": "1980s_live_action_action",
+    "agency_affiliation": "RecruiterCo-001",
+    "recruiter_specialty": "network architecture",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.86,
+      "reliability": 0.84
+    },
+    "compensation_accuracy_score": 0.74,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 18,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.72,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Melissa_Foster_94665c4b.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-7978827a",
+    "character_name": "Steve Urkel",
+    "actor_name": "Jaleel White",
+    "show": "Family Matters",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-002",
+    "recruiter_specialty": "software architecture",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.78,
+      "reliability": 0.72
+    },
+    "compensation_accuracy_score": 0.62,
+    "followup_frequency_days": 9,
+    "response_latency_hours": 46,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.56,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Steve_Urkel_7978827a.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-c58053d9",
+    "character_name": "Lisa Turtle",
+    "actor_name": "Lark Voorhies",
+    "show": "Saved by the Bell",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-003",
+    "recruiter_specialty": "database engineering",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.7,
+      "reliability": 0.6
+    },
+    "compensation_accuracy_score": 0.5,
+    "followup_frequency_days": 8,
+    "response_latency_hours": 30,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.4,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Lisa_Turtle_c58053d9.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-8091a675",
+    "character_name": "Arnold Jackson",
+    "actor_name": "Gary Coleman",
+    "show": "Different Strokes",
+    "category": "expanded_tv",
+    "agency_affiliation": "RecruiterCo-004",
+    "recruiter_specialty": "database engineering",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.85,
+      "reliability": 0.83
+    },
+    "compensation_accuracy_score": 0.74,
+    "followup_frequency_days": 3,
+    "response_latency_hours": 30,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.72,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Arnold_Jackson_8091a675.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-5f721091",
+    "character_name": "Willis Jackson",
+    "actor_name": "Todd Bridges",
+    "show": "Different Strokes",
+    "category": "expanded_tv",
+    "agency_affiliation": "RecruiterCo-005",
+    "recruiter_specialty": "API design",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.72,
+      "reliability": 0.66
+    },
+    "compensation_accuracy_score": 0.59,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 43,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.52,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Willis_Jackson_5f721091.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-3c4c02b0",
+    "character_name": "Mike Seaver",
+    "actor_name": "Kirk Cameron",
+    "show": "Growing Pains",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-006",
+    "recruiter_specialty": "API design",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.72,
+      "reliability": 0.63
+    },
+    "compensation_accuracy_score": 0.53,
+    "followup_frequency_days": 3,
+    "response_latency_hours": 43,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.44,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Mike_Seaver_3c4c02b0.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-a36d77e0",
+    "character_name": "Bonnie Clark",
+    "actor_name": "Tracey Gold",
+    "show": "Growing Pains",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-007",
+    "recruiter_specialty": "API design",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.82,
+      "reliability": 0.78
+    },
+    "compensation_accuracy_score": 0.68,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 34,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.64,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Bonnie_Clark_a36d77e0.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-2c1f10d7",
+    "character_name": "Ralph Wiggum",
+    "actor_name": "Nancy Cartwright",
+    "show": "The Simpsons",
+    "category": "other_animated",
+    "agency_affiliation": "RecruiterCo-008",
+    "recruiter_specialty": "product management",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.68,
+      "reliability": 0.59
+    },
+    "compensation_accuracy_score": 0.53,
+    "followup_frequency_days": 9,
+    "response_latency_hours": 47,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.44,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Ralph_Wiggum_2c1f10d7.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-4a356635",
+    "character_name": "Lisa Simpson",
+    "actor_name": "Nancy Cartwright",
+    "show": "The Simpsons",
+    "category": "other_animated",
+    "agency_affiliation": "RecruiterCo-009",
+    "recruiter_specialty": "security audit",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.65,
+      "reliability": 0.55
+    },
+    "compensation_accuracy_score": 0.5,
+    "followup_frequency_days": 7,
+    "response_latency_hours": 26,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.4,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Lisa_Simpson_4a356635.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-7ee2d230",
+    "character_name": "He-Man",
+    "actor_name": "Frank Langella",
+    "show": "He-Man and the Masters of the Universe",
+    "category": "1980s_sat_morning_animated",
+    "agency_affiliation": "RecruiterCo-010",
+    "recruiter_specialty": "API design",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.84,
+      "reliability": 0.81
+    },
+    "compensation_accuracy_score": 0.71,
+    "followup_frequency_days": 5,
+    "response_latency_hours": 25,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.68,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/He-Man_7ee2d230.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-2ac76a1b",
+    "character_name": "She-Ra",
+    "actor_name": "Melissa Gilbert",
+    "show": "She-Ra: Princess of Power",
+    "category": "1980s_sat_morning_animated",
+    "agency_affiliation": "RecruiterCo-011",
+    "recruiter_specialty": "software architecture",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.7,
+      "reliability": 0.6
+    },
+    "compensation_accuracy_score": 0.5,
+    "followup_frequency_days": 9,
+    "response_latency_hours": 46,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.4,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/She-Ra_2ac76a1b.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-41f5287f",
+    "character_name": "Optimus Prime",
+    "actor_name": "Peter Cullen",
+    "show": "The Transformers",
+    "category": "1980s_sat_morning_animated",
+    "agency_affiliation": "RecruiterCo-012",
+    "recruiter_specialty": "cloud infrastructure",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.8,
+      "reliability": 0.75
+    },
+    "compensation_accuracy_score": 0.65,
+    "followup_frequency_days": 5,
+    "response_latency_hours": 13,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.6,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Optimus_Prime_41f5287f.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-c03a7ef3",
+    "character_name": "Hawk",
+    "actor_name": "Michael Bell",
+    "show": "G.I. Joe: A Real American Hero",
+    "category": "1980s_sat_morning_animated",
+    "agency_affiliation": "RecruiterCo-013",
+    "recruiter_specialty": "database engineering",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.78,
+      "reliability": 0.72
+    },
+    "compensation_accuracy_score": 0.62,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 12,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.56,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Hawk_c03a7ef3.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-8dd7682a",
+    "character_name": "Snake Eyes",
+    "actor_name": "Christopher Daniel Barnes",
+    "show": "G.I. Joe: A Real American Hero",
+    "category": "1980s_sat_morning_animated",
+    "agency_affiliation": "RecruiterCo-014",
+    "recruiter_specialty": "cloud infrastructure",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.86,
+      "reliability": 0.84
+    },
+    "compensation_accuracy_score": 0.74,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 40,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.72,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Snake_Eyes_8dd7682a.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-c524171a",
+    "character_name": "Misty Knight",
+    "actor_name": "Susan Fox",
+    "show": "Luke Cage",
+    "category": "expanded_tv",
+    "agency_affiliation": "RecruiterCo-015",
+    "recruiter_specialty": "security audit",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.72,
+      "reliability": 0.66
+    },
+    "compensation_accuracy_score": 0.59,
+    "followup_frequency_days": 6,
+    "response_latency_hours": 35,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.52,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Misty_Knight_c524171a.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-8b3c66c9",
+    "character_name": "Luke Cage",
+    "actor_name": "Mike Colter",
+    "show": "Luke Cage",
+    "category": "expanded_tv",
+    "agency_affiliation": "RecruiterCo-016",
+    "recruiter_specialty": "Rust backend",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.65,
+      "reliability": 0.55
+    },
+    "compensation_accuracy_score": 0.5,
+    "followup_frequency_days": 5,
+    "response_latency_hours": 14,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.4,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Luke_Cage_8b3c66c9.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-ff2e41d3",
+    "character_name": "Claire Huxtable",
+    "actor_name": "Phylicia Rashad",
+    "show": "The Cosby Show",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-017",
+    "recruiter_specialty": "software architecture",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.8,
+      "reliability": 0.75
+    },
+    "compensation_accuracy_score": 0.65,
+    "followup_frequency_days": 3,
+    "response_latency_hours": 37,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.6,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Claire_Huxtable_ff2e41d3.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-4b36d4eb",
+    "character_name": "Cliff Huxtable",
+    "actor_name": "Bill Cosby",
+    "show": "The Cosby Show",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-018",
+    "recruiter_specialty": "database engineering",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.74,
+      "reliability": 0.66
+    },
+    "compensation_accuracy_score": 0.56,
+    "followup_frequency_days": 6,
+    "response_latency_hours": 12,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.48,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Cliff_Huxtable_4b36d4eb.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-fe60892b",
+    "character_name": "Will Smith",
+    "actor_name": "Will Smith",
+    "show": "The Fresh Prince of Bel-Air",
+    "category": "expanded_tv",
+    "agency_affiliation": "RecruiterCo-019",
+    "recruiter_specialty": "software architecture",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.85,
+      "reliability": 0.83
+    },
+    "compensation_accuracy_score": 0.74,
+    "followup_frequency_days": 3,
+    "response_latency_hours": 28,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.72,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Will_Smith_fe60892b.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-fbd25e00",
+    "character_name": "Al Borland",
+    "actor_name": "Tim Allen",
+    "show": "Home Improvement",
+    "category": "expanded_tv",
+    "agency_affiliation": "RecruiterCo-020",
+    "recruiter_specialty": "API design",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.82,
+      "reliability": 0.8
+    },
+    "compensation_accuracy_score": 0.71,
+    "followup_frequency_days": 6,
+    "response_latency_hours": 25,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.68,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Al_Borland_fbd25e00.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-98d6fd15",
+    "character_name": "Tim Taylor",
+    "actor_name": "Tim Allen",
+    "show": "Home Improvement",
+    "category": "expanded_tv",
+    "agency_affiliation": "RecruiterCo-021",
+    "recruiter_specialty": "API design",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.68,
+      "reliability": 0.59
+    },
+    "compensation_accuracy_score": 0.53,
+    "followup_frequency_days": 6,
+    "response_latency_hours": 43,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.44,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Tim_Taylor_98d6fd15.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-aa29e33f",
+    "character_name": "Judge Reinhold",
+    "actor_name": "Judge Reinhold",
+    "show": "Beverly Hills Cop",
+    "category": "1980s_live_action_action",
+    "agency_affiliation": "RecruiterCo-022",
+    "recruiter_specialty": "product management",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.84,
+      "reliability": 0.81
+    },
+    "compensation_accuracy_score": 0.71,
+    "followup_frequency_days": 8,
+    "response_latency_hours": 47,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.68,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Judge_Reinhold_aa29e33f.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-1d249c8e",
+    "character_name": "Detective Axel Foley",
+    "actor_name": "Eddie Murphy",
+    "show": "Beverly Hills Cop",
+    "category": "1980s_live_action_action",
+    "agency_affiliation": "RecruiterCo-023",
+    "recruiter_specialty": "API design",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.86,
+      "reliability": 0.84
+    },
+    "compensation_accuracy_score": 0.74,
+    "followup_frequency_days": 6,
+    "response_latency_hours": 16,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.72,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Detective_Axel_Foley_1d249c8e.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-687b0e2c",
+    "character_name": "Sonny Crockett",
+    "actor_name": "Don Johnson",
+    "show": "Miami Vice",
+    "category": "1980s_live_action_action",
+    "agency_affiliation": "RecruiterCo-024",
+    "recruiter_specialty": "database engineering",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.88,
+      "reliability": 0.87
+    },
+    "compensation_accuracy_score": 0.77,
+    "followup_frequency_days": 6,
+    "response_latency_hours": 39,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.76,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Sonny_Crockett_687b0e2c.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-bc3a4da0",
+    "character_name": "Detective Ricardo Tubbs",
+    "actor_name": "Philip Michael Thomas",
+    "show": "Miami Vice",
+    "category": "1980s_live_action_action",
+    "agency_affiliation": "RecruiterCo-025",
+    "recruiter_specialty": "PHP full-stack",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.7,
+      "reliability": 0.6
+    },
+    "compensation_accuracy_score": 0.5,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 42,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.4,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Detective_Ricardo_Tubbs_bc3a4da0.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-6d9bcb28",
+    "character_name": "Magnum",
+    "actor_name": "Tom Selleck",
+    "show": "Magnum, P.I.",
+    "category": "1980s_live_action_action",
+    "agency_affiliation": "RecruiterCo-001",
+    "recruiter_specialty": "API design",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.8,
+      "reliability": 0.75
+    },
+    "compensation_accuracy_score": 0.65,
+    "followup_frequency_days": 3,
+    "response_latency_hours": 25,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.6,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Magnum_6d9bcb28.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-7b22ef6a",
+    "character_name": "Samantha Marlowe",
+    "actor_name": "Cyndi Lauper",
+    "show": "Moonlighting",
+    "category": "1980s_live_action_action",
+    "agency_affiliation": "RecruiterCo-002",
+    "recruiter_specialty": "Rust backend",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.72,
+      "reliability": 0.63
+    },
+    "compensation_accuracy_score": 0.53,
+    "followup_frequency_days": 8,
+    "response_latency_hours": 41,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.44,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Samantha_Marlowe_7b22ef6a.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-9f3d43d8",
+    "character_name": "David Addison",
+    "actor_name": "Bruce Willis",
+    "show": "Moonlighting",
+    "category": "1980s_live_action_action",
+    "agency_affiliation": "RecruiterCo-003",
+    "recruiter_specialty": "product management",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.74,
+      "reliability": 0.66
+    },
+    "compensation_accuracy_score": 0.56,
+    "followup_frequency_days": 5,
+    "response_latency_hours": 38,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.48,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/David_Addison_9f3d43d8.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-3fd9e5f9",
+    "character_name": "Jennifer Marlowe",
+    "actor_name": "Linda Lavin",
+    "show": "Alice",
+    "category": "expanded_tv",
+    "agency_affiliation": "RecruiterCo-004",
+    "recruiter_specialty": "PHP full-stack",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.85,
+      "reliability": 0.83
+    },
+    "compensation_accuracy_score": 0.74,
+    "followup_frequency_days": 6,
+    "response_latency_hours": 42,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.72,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Jennifer_Marlowe_3fd9e5f9.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-1550651f",
+    "character_name": "Flo",
+    "actor_name": "Polly Holliday",
+    "show": "Alice",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-005",
+    "recruiter_specialty": "API design",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.78,
+      "reliability": 0.72
+    },
+    "compensation_accuracy_score": 0.62,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 34,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.56,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Flo_1550651f.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-99ba9c6a",
+    "character_name": "Sam Malone",
+    "actor_name": "Ted Danson",
+    "show": "Cheers",
+    "category": "expanded_tv",
+    "agency_affiliation": "RecruiterCo-006",
+    "recruiter_specialty": "database engineering",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.72,
+      "reliability": 0.66
+    },
+    "compensation_accuracy_score": 0.59,
+    "followup_frequency_days": 3,
+    "response_latency_hours": 39,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.52,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Sam_Malone_99ba9c6a.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-c5e293e4",
+    "character_name": "Daphne Blake",
+    "actor_name": "Meredith MacNeill",
+    "show": "Scooby-Doo",
+    "category": "other_animated",
+    "agency_affiliation": "RecruiterCo-007",
+    "recruiter_specialty": "network architecture",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.78,
+      "reliability": 0.73
+    },
+    "compensation_accuracy_score": 0.65,
+    "followup_frequency_days": 8,
+    "response_latency_hours": 45,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.6,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Daphne_Blake_c5e293e4.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-cb306d25",
+    "character_name": "Velma Dinkley",
+    "actor_name": "Mindy Cohn",
+    "show": "Scooby-Doo",
+    "category": "other_animated",
+    "agency_affiliation": "RecruiterCo-008",
+    "recruiter_specialty": "database engineering",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.85,
+      "reliability": 0.83
+    },
+    "compensation_accuracy_score": 0.74,
+    "followup_frequency_days": 3,
+    "response_latency_hours": 12,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.72,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Velma_Dinkley_cb306d25.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-0810e68d",
+    "character_name": "Fred Jones",
+    "actor_name": "Frank Welker",
+    "show": "Scooby-Doo",
+    "category": "other_animated",
+    "agency_affiliation": "RecruiterCo-009",
+    "recruiter_specialty": "software architecture",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.68,
+      "reliability": 0.59
+    },
+    "compensation_accuracy_score": 0.53,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 37,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.44,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Fred_Jones_0810e68d.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-2f46512f",
+    "character_name": "Darlene Conner",
+    "actor_name": "Lecy Goranson",
+    "show": "Roseanne",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-010",
+    "recruiter_specialty": "software architecture",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.84,
+      "reliability": 0.81
+    },
+    "compensation_accuracy_score": 0.71,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 37,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.68,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Darlene_Conner_2f46512f.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-9196cbca",
+    "character_name": "Dan Conner",
+    "actor_name": "John Goodman",
+    "show": "Roseanne",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-011",
+    "recruiter_specialty": "cloud infrastructure",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.86,
+      "reliability": 0.84
+    },
+    "compensation_accuracy_score": 0.74,
+    "followup_frequency_days": 4,
+    "response_latency_hours": 40,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.72,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Dan_Conner_9196cbca.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-405f7bfc",
+    "character_name": "Becky Conner",
+    "actor_name": "Lindsey Lohan",
+    "show": "Roseanne",
+    "category": "1980s_live_action_sitcom",
+    "agency_affiliation": "RecruiterCo-012",
+    "recruiter_specialty": "cloud infrastructure",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.74,
+      "reliability": 0.66
+    },
+    "compensation_accuracy_score": 0.56,
+    "followup_frequency_days": 6,
+    "response_latency_hours": 22,
+    "communication_style": "direct, era-experienced",
+    "typical_job_quality": 0.48,
+    "behavioral_scenario_tags": [
+      "vague_description",
+      "requirements_change",
+      "followup",
+      "duplicate_opportunity",
+      "compensation_ambiguity",
+      "urgency_pressure"
+    ],
+    "image_path": "./images/Becky_Conner_405f7bfc.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-c04bc805",
+    "character_name": "Leonardo",
+    "actor_name": "Patricio Carr",
+    "show": "Teenage Mutant Ninja Turtles",
+    "category": "other_animated",
+    "agency_affiliation": "RecruiterCo-013",
+    "recruiter_specialty": "security audit",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.68,
+      "reliability": 0.59
+    },
+    "compensation_accuracy_score": 0.53,
+    "followup_frequency_days": 9,
+    "response_latency_hours": 17,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.44,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Leonardo_c04bc805.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-053e9c5f",
+    "character_name": "Raphael",
+    "actor_name": "Cam Clarke",
+    "show": "Teenage Mutant Ninja Turtles",
+    "category": "other_animated",
+    "agency_affiliation": "RecruiterCo-014",
+    "recruiter_specialty": "product management",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.72,
+      "reliability": 0.66
+    },
+    "compensation_accuracy_score": 0.59,
+    "followup_frequency_days": 5,
+    "response_latency_hours": 47,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.52,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Raphael_053e9c5f.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  },
+  {
+    "recruiter_id": "recr-b831618d",
+    "character_name": "Donatello",
+    "actor_name": "Rob Paulsen",
+    "show": "Teenage Mutant Ninja Turtles",
+    "category": "other_animated",
+    "agency_affiliation": "RecruiterCo-015",
+    "recruiter_specialty": "database engineering",
+    "technical_literacy": "high",
+    "honesty_reliability_score": {
+      "honesty": 0.72,
+      "reliability": 0.66
+    },
+    "compensation_accuracy_score": 0.59,
+    "followup_frequency_days": 3,
+    "response_latency_hours": 39,
+    "communication_style": "modern, tech-native",
+    "typical_job_quality": 0.52,
+    "behavioral_scenario_tags": [
+      "followup",
+      "requirements_change",
+      "duplicate_opportunity"
+    ],
+    "image_path": "./images/Donatello_b831618d.jpg",
+    "image_verified": true,
+    "image_retrieval_method": "tvmaze_api",
+    "image_type": "actor_headshot"
+  }
+]

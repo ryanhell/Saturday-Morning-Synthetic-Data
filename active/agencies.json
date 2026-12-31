@@ -1,0 +1,177 @@
+[
+  {
+    "agency_id": "agency-001",
+    "name": "RecruiterCo-001",
+    "specialty": "database engineering",
+    "contact_email": "contact@rc001.test",
+    "website": "https://recruiterco001.test"
+  },
+  {
+    "agency_id": "agency-002",
+    "name": "RecruiterCo-002",
+    "specialty": "cloud infrastructure",
+    "contact_email": "contact@rc002.test",
+    "website": "https://recruiterco002.test"
+  },
+  {
+    "agency_id": "agency-003",
+    "name": "RecruiterCo-003",
+    "specialty": "Rust backend",
+    "contact_email": "contact@rc003.test",
+    "website": "https://recruiterco003.test"
+  },
+  {
+    "agency_id": "agency-004",
+    "name": "RecruiterCo-004",
+    "specialty": "PHP full-stack",
+    "contact_email": "contact@rc004.test",
+    "website": "https://recruiterco004.test"
+  },
+  {
+    "agency_id": "agency-005",
+    "name": "RecruiterCo-005",
+    "specialty": "API design",
+    "contact_email": "contact@rc005.test",
+    "website": "https://recruiterco005.test"
+  },
+  {
+    "agency_id": "agency-006",
+    "name": "RecruiterCo-006",
+    "specialty": "security audit",
+    "contact_email": "contact@rc006.test",
+    "website": "https://recruiterco006.test"
+  },
+  {
+    "agency_id": "agency-007",
+    "name": "RecruiterCo-007",
+    "specialty": "network architecture",
+    "contact_email": "contact@rc007.test",
+    "website": "https://recruiterco007.test"
+  },
+  {
+    "agency_id": "agency-008",
+    "name": "RecruiterCo-008",
+    "specialty": "software architecture",
+    "contact_email": "contact@rc008.test",
+    "website": "https://recruiterco008.test"
+  },
+  {
+    "agency_id": "agency-009",
+    "name": "RecruiterCo-009",
+    "specialty": "product management",
+    "contact_email": "contact@rc009.test",
+    "website": "https://recruiterco009.test"
+  },
+  {
+    "agency_id": "agency-010",
+    "name": "RecruiterCo-010",
+    "specialty": "devOps and CI/CD",
+    "contact_email": "contact@rc010.test",
+    "website": "https://recruiterco010.test"
+  },
+  {
+    "agency_id": "agency-011",
+    "name": "RecruiterCo-011",
+    "specialty": "database engineering",
+    "contact_email": "contact@rc011.test",
+    "website": "https://recruiterco011.test"
+  },
+  {
+    "agency_id": "agency-012",
+    "name": "RecruiterCo-012",
+    "specialty": "cloud infrastructure",
+    "contact_email": "contact@rc012.test",
+    "website": "https://recruiterco012.test"
+  },
+  {
+    "agency_id": "agency-013",
+    "name": "RecruiterCo-013",
+    "specialty": "Rust backend",
+    "contact_email": "contact@rc013.test",
+    "website": "https://recruiterco013.test"
+  },
+  {
+    "agency_id": "agency-014",
+    "name": "RecruiterCo-014",
+    "specialty": "PHP full-stack",
+    "contact_email": "contact@rc014.test",
+    "website": "https://recruiterco014.test"
+  },
+  {
+    "agency_id": "agency-015",
+    "name": "RecruiterCo-015",
+    "specialty": "API design",
+    "contact_email": "contact@rc015.test",
+    "website": "https://recruiterco015.test"
+  },
+  {
+    "agency_id": "agency-016",
+    "name": "RecruiterCo-016",
+    "specialty": "security audit",
+    "contact_email": "contact@rc016.test",
+    "website": "https://recruiterco016.test"
+  },
+  {
+    "agency_id": "agency-017",
+    "name": "RecruiterCo-017",
+    "specialty": "network architecture",
+    "contact_email": "contact@rc017.test",
+    "website": "https://recruiterco017.test"
+  },
+  {
+    "agency_id": "agency-018",
+    "name": "RecruiterCo-018",
+    "specialty": "software architecture",
+    "contact_email": "contact@rc018.test",
+    "website": "https://recruiterco018.test"
+  },
+  {
+    "agency_id": "agency-019",
+    "name": "RecruiterCo-019",
+    "specialty": "product management",
+    "contact_email": "contact@rc019.test",
+    "website": "https://recruiterco019.test"
+  },
+  {
+    "agency_id": "agency-020",
+    "name": "RecruiterCo-020",
+    "specialty": "devOps and CI/CD",
+    "contact_email": "contact@rc020.test",
+    "website": "https://recruiterco020.test"
+  },
+  {
+    "agency_id": "agency-021",
+    "name": "RecruiterCo-021",
+    "specialty": "database engineering",
+    "contact_email": "contact@rc021.test",
+    "website": "https://recruiterco021.test"
+  },
+  {
+    "agency_id": "agency-022",
+    "name": "RecruiterCo-022",
+    "specialty": "cloud infrastructure",
+    "contact_email": "contact@rc022.test",
+    "website": "https://recruiterco022.test"
+  },
+  {
+    "agency_id": "agency-023",
+    "name": "RecruiterCo-023",
+    "specialty": "Rust backend",
+    "contact_email": "contact@rc023.test",
+    "website": "https://recruiterco023.test"
+  },
+  {
+    "agency_id": "agency-024",
+    "name": "RecruiterCo-024",
+    "specialty": "PHP full-stack",
+    "contact_email": "contact@rc024.test",
+    "website": "https://recruiterco024.test"
+  },
+  {
+    "agency_id": "agency-025",
+    "name": "RecruiterCo-025",
+    "specialty": "API design",
+    "contact_email": "contact@rc025.test",
+    "website": "https://recruiterco025.test"
+  }
+]

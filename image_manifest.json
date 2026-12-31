@@ -1,0 +1,257 @@
+{
+  "total_characters_evaluated": 41,
+  "active_with_verified_images": [
+    {
+      "character_name": "Melissa Foster",
+      "image_path": "./images/Melissa_Foster_94665c4b.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Steve Urkel",
+      "image_path": "./images/Steve_Urkel_7978827a.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Lisa Turtle",
+      "image_path": "./images/Lisa_Turtle_c58053d9.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Arnold Jackson",
+      "image_path": "./images/Arnold_Jackson_8091a675.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Willis Jackson",
+      "image_path": "./images/Willis_Jackson_5f721091.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Mike Seaver",
+      "image_path": "./images/Mike_Seaver_3c4c02b0.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Bonnie Clark",
+      "image_path": "./images/Bonnie_Clark_a36d77e0.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Ralph Wiggum",
+      "image_path": "./images/Ralph_Wiggum_2c1f10d7.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Lisa Simpson",
+      "image_path": "./images/Lisa_Simpson_4a356635.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "He-Man",
+      "image_path": "./images/He-Man_7ee2d230.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "She-Ra",
+      "image_path": "./images/She-Ra_2ac76a1b.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Optimus Prime",
+      "image_path": "./images/Optimus_Prime_41f5287f.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Hawk",
+      "image_path": "./images/Hawk_c03a7ef3.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Snake Eyes",
+      "image_path": "./images/Snake_Eyes_8dd7682a.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Misty Knight",
+      "image_path": "./images/Misty_Knight_c524171a.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Luke Cage",
+      "image_path": "./images/Luke_Cage_8b3c66c9.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Claire Huxtable",
+      "image_path": "./images/Claire_Huxtable_ff2e41d3.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Cliff Huxtable",
+      "image_path": "./images/Cliff_Huxtable_4b36d4eb.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Will Smith",
+      "image_path": "./images/Will_Smith_fe60892b.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Al Borland",
+      "image_path": "./images/Al_Borland_fbd25e00.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Tim Taylor",
+      "image_path": "./images/Tim_Taylor_98d6fd15.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Judge Reinhold",
+      "image_path": "./images/Judge_Reinhold_aa29e33f.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Detective Axel Foley",
+      "image_path": "./images/Detective_Axel_Foley_1d249c8e.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Sonny Crockett",
+      "image_path": "./images/Sonny_Crockett_687b0e2c.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Detective Ricardo Tubbs",
+      "image_path": "./images/Detective_Ricardo_Tubbs_bc3a4da0.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Magnum",
+      "image_path": "./images/Magnum_6d9bcb28.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Samantha Marlowe",
+      "image_path": "./images/Samantha_Marlowe_7b22ef6a.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "David Addison",
+      "image_path": "./images/David_Addison_9f3d43d8.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Jennifer Marlowe",
+      "image_path": "./images/Jennifer_Marlowe_3fd9e5f9.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Flo",
+      "image_path": "./images/Flo_1550651f.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Sam Malone",
+      "image_path": "./images/Sam_Malone_99ba9c6a.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Daphne Blake",
+      "image_path": "./images/Daphne_Blake_c5e293e4.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Velma Dinkley",
+      "image_path": "./images/Velma_Dinkley_cb306d25.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Fred Jones",
+      "image_path": "./images/Fred_Jones_0810e68d.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Darlene Conner",
+      "image_path": "./images/Darlene_Conner_2f46512f.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Dan Conner",
+      "image_path": "./images/Dan_Conner_9196cbca.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Becky Conner",
+      "image_path": "./images/Becky_Conner_405f7bfc.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Leonardo",
+      "image_path": "./images/Leonardo_c04bc805.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Raphael",
+      "image_path": "./images/Raphael_053e9c5f.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    },
+    {
+      "character_name": "Donatello",
+      "image_path": "./images/Donatello_b831618d.jpg",
+      "image_verified": true,
+      "image_type": "actor_headshot"
+    }
+  ],
+  "unfit_no_image": [
+    {
+      "character_name": "Michelangelo",
+      "reason": "no_qualifying_image_found",
+      "image_search_term": ""
+    }
+  ],
+  "image_download_stats": {
+    "attempted": 41,
+    "succeeded": 40,
+    "failed": 1
+  }
+}

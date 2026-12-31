@@ -1,0 +1,1002 @@
+[
+  {
+    "job_id": 0,
+    "title": "Senior Rust Engineer",
+    "description": "We are seeking an experienced Rust engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "Rust",
+    "legitimate": true,
+    "compensation": "$120,000/yr",
+    "posted_date": "2026-01-01",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 1,
+    "title": "PHP Developer",
+    "description": "Hiring PHP. Must have 5+ years experience. Send resume today!",
+    "technical_role": "PHP",
+    "legitimate": true,
+    "compensation": "$93,000/yr",
+    "posted_date": "2026-02-02",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 2,
+    "title": "SQL Engineer",
+    "description": "We need a SQL ASAP. Vague details but good pay.",
+    "technical_role": "SQL",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-03-03",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 3,
+    "title": "Lead PostgreSQL Architect",
+    "description": "Lead architectural design for PostgreSQL systems. Strategic role with significant impact.",
+    "technical_role": "PostgreSQL",
+    "legitimate": true,
+    "compensation": "$171,000/yr",
+    "posted_date": "2026-04-04",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 4,
+    "title": "Docker Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in Docker and related tools.",
+    "technical_role": "Docker",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-05-05",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 5,
+    "title": "Principal Podman Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "Podman",
+    "legitimate": true,
+    "compensation": "$230,000/yr + equity",
+    "posted_date": "2026-06-06",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 6,
+    "title": "AWS Consultant",
+    "description": "Consulting AWS advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "AWS",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-07-07",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 7,
+    "title": "Innovation networking Engineer",
+    "description": "Work on cutting-edge networking technologies. Startup environment, equity-focused.",
+    "technical_role": "networking",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-08-08",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 8,
+    "title": "Reliable APIs Developer",
+    "description": "We are hiring a reliable APIs engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "APIs",
+    "legitimate": true,
+    "compensation": "$132,000/yr",
+    "posted_date": "2026-09-09",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 9,
+    "title": "Top integrations Engineer",
+    "description": "Top-tier integrations engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "integrations",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-10-10",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 10,
+    "title": "Senior security Engineer",
+    "description": "We are seeking an experienced security engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "security",
+    "legitimate": true,
+    "compensation": "$170,000/yr",
+    "posted_date": "2026-11-11",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 11,
+    "title": "infrastructure Developer",
+    "description": "Hiring infrastructure. Must have 5+ years experience. Send resume today!",
+    "technical_role": "infrastructure",
+    "legitimate": true,
+    "compensation": "$123,000/yr",
+    "posted_date": "2026-12-12",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 12,
+    "title": "software engineering Engineer",
+    "description": "We need a software engineering ASAP. Vague details but good pay.",
+    "technical_role": "software engineering",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-01-13",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 13,
+    "title": "Lead database engineering Architect",
+    "description": "Lead architectural design for database engineering systems. Strategic role with significant impact.",
+    "technical_role": "database engineering",
+    "legitimate": true,
+    "compensation": "$241,000/yr",
+    "posted_date": "2026-02-14",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 14,
+    "title": "Rust Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in Rust and related tools.",
+    "technical_role": "Rust",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-03-15",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 15,
+    "title": "Principal PHP Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "PHP",
+    "legitimate": true,
+    "compensation": "$330,000/yr + equity",
+    "posted_date": "2026-04-16",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 16,
+    "title": "SQL Consultant",
+    "description": "Consulting SQL advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "SQL",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-05-17",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 17,
+    "title": "Innovation PostgreSQL Engineer",
+    "description": "Work on cutting-edge PostgreSQL technologies. Startup environment, equity-focused.",
+    "technical_role": "PostgreSQL",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-06-18",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 18,
+    "title": "Reliable Docker Developer",
+    "description": "We are hiring a reliable Docker engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "Docker",
+    "legitimate": true,
+    "compensation": "$172,000/yr",
+    "posted_date": "2026-07-19",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 19,
+    "title": "Top Podman Engineer",
+    "description": "Top-tier Podman engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "Podman",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-08-20",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 20,
+    "title": "Senior AWS Engineer",
+    "description": "We are seeking an experienced AWS engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "AWS",
+    "legitimate": true,
+    "compensation": "$220,000/yr",
+    "posted_date": "2026-09-21",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 21,
+    "title": "networking Developer",
+    "description": "Hiring networking. Must have 5+ years experience. Send resume today!",
+    "technical_role": "networking",
+    "legitimate": true,
+    "compensation": "$153,000/yr",
+    "posted_date": "2026-10-22",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 22,
+    "title": "APIs Engineer",
+    "description": "We need a APIs ASAP. Vague details but good pay.",
+    "technical_role": "APIs",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-11-23",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 23,
+    "title": "Lead integrations Architect",
+    "description": "Lead architectural design for integrations systems. Strategic role with significant impact.",
+    "technical_role": "integrations",
+    "legitimate": true,
+    "compensation": "$311,000/yr",
+    "posted_date": "2026-12-24",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 24,
+    "title": "security Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in security and related tools.",
+    "technical_role": "security",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-01-25",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 25,
+    "title": "Principal infrastructure Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "infrastructure",
+    "legitimate": true,
+    "compensation": "$430,000/yr + equity",
+    "posted_date": "2026-02-26",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 26,
+    "title": "software engineering Consultant",
+    "description": "Consulting software engineering advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "software engineering",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-03-27",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 27,
+    "title": "Innovation database engineering Engineer",
+    "description": "Work on cutting-edge database engineering technologies. Startup environment, equity-focused.",
+    "technical_role": "database engineering",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-04-28",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 28,
+    "title": "Reliable Rust Developer",
+    "description": "We are hiring a reliable Rust engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "Rust",
+    "legitimate": true,
+    "compensation": "$212,000/yr",
+    "posted_date": "2026-05-01",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 29,
+    "title": "Top PHP Engineer",
+    "description": "Top-tier PHP engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "PHP",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-06-02",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 30,
+    "title": "Senior SQL Engineer",
+    "description": "We are seeking an experienced SQL engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "SQL",
+    "legitimate": true,
+    "compensation": "$270,000/yr",
+    "posted_date": "2026-07-03",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 31,
+    "title": "PostgreSQL Developer",
+    "description": "Hiring PostgreSQL. Must have 5+ years experience. Send resume today!",
+    "technical_role": "PostgreSQL",
+    "legitimate": true,
+    "compensation": "$183,000/yr",
+    "posted_date": "2026-08-04",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 32,
+    "title": "Docker Engineer",
+    "description": "We need a Docker ASAP. Vague details but good pay.",
+    "technical_role": "Docker",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-09-05",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 33,
+    "title": "Lead Podman Architect",
+    "description": "Lead architectural design for Podman systems. Strategic role with significant impact.",
+    "technical_role": "Podman",
+    "legitimate": true,
+    "compensation": "$381,000/yr",
+    "posted_date": "2026-10-06",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 34,
+    "title": "AWS Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in AWS and related tools.",
+    "technical_role": "AWS",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-11-07",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 35,
+    "title": "Principal networking Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "networking",
+    "legitimate": true,
+    "compensation": "$530,000/yr + equity",
+    "posted_date": "2026-12-08",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 36,
+    "title": "APIs Consultant",
+    "description": "Consulting APIs advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "APIs",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-01-09",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 37,
+    "title": "Innovation integrations Engineer",
+    "description": "Work on cutting-edge integrations technologies. Startup environment, equity-focused.",
+    "technical_role": "integrations",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-02-10",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 38,
+    "title": "Reliable security Developer",
+    "description": "We are hiring a reliable security engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "security",
+    "legitimate": true,
+    "compensation": "$252,000/yr",
+    "posted_date": "2026-03-11",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 39,
+    "title": "Top infrastructure Engineer",
+    "description": "Top-tier infrastructure engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "infrastructure",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-04-12",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 40,
+    "title": "Senior software engineering Engineer",
+    "description": "We are seeking an experienced software engineering engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "software engineering",
+    "legitimate": true,
+    "compensation": "$320,000/yr",
+    "posted_date": "2026-05-13",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 41,
+    "title": "database engineering Developer",
+    "description": "Hiring database engineering. Must have 5+ years experience. Send resume today!",
+    "technical_role": "database engineering",
+    "legitimate": true,
+    "compensation": "$213,000/yr",
+    "posted_date": "2026-06-14",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 42,
+    "title": "Rust Engineer",
+    "description": "We need a Rust ASAP. Vague details but good pay.",
+    "technical_role": "Rust",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-07-15",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 43,
+    "title": "Lead PHP Architect",
+    "description": "Lead architectural design for PHP systems. Strategic role with significant impact.",
+    "technical_role": "PHP",
+    "legitimate": true,
+    "compensation": "$451,000/yr",
+    "posted_date": "2026-08-16",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 44,
+    "title": "SQL Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in SQL and related tools.",
+    "technical_role": "SQL",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-09-17",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 45,
+    "title": "Principal PostgreSQL Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "PostgreSQL",
+    "legitimate": true,
+    "compensation": "$630,000/yr + equity",
+    "posted_date": "2026-10-18",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 46,
+    "title": "Docker Consultant",
+    "description": "Consulting Docker advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "Docker",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-11-19",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 47,
+    "title": "Innovation Podman Engineer",
+    "description": "Work on cutting-edge Podman technologies. Startup environment, equity-focused.",
+    "technical_role": "Podman",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-12-20",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 48,
+    "title": "Reliable AWS Developer",
+    "description": "We are hiring a reliable AWS engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "AWS",
+    "legitimate": true,
+    "compensation": "$292,000/yr",
+    "posted_date": "2026-01-21",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 49,
+    "title": "Top networking Engineer",
+    "description": "Top-tier networking engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "networking",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-02-22",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 50,
+    "title": "Senior APIs Engineer",
+    "description": "We are seeking an experienced APIs engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "APIs",
+    "legitimate": true,
+    "compensation": "$370,000/yr",
+    "posted_date": "2026-03-23",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 51,
+    "title": "integrations Developer",
+    "description": "Hiring integrations. Must have 5+ years experience. Send resume today!",
+    "technical_role": "integrations",
+    "legitimate": true,
+    "compensation": "$243,000/yr",
+    "posted_date": "2026-04-24",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 52,
+    "title": "security Engineer",
+    "description": "We need a security ASAP. Vague details but good pay.",
+    "technical_role": "security",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-05-25",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 53,
+    "title": "Lead infrastructure Architect",
+    "description": "Lead architectural design for infrastructure systems. Strategic role with significant impact.",
+    "technical_role": "infrastructure",
+    "legitimate": true,
+    "compensation": "$521,000/yr",
+    "posted_date": "2026-06-26",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 54,
+    "title": "software engineering Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in software engineering and related tools.",
+    "technical_role": "software engineering",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-07-27",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 55,
+    "title": "Principal database engineering Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "database engineering",
+    "legitimate": true,
+    "compensation": "$730,000/yr + equity",
+    "posted_date": "2026-08-28",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 56,
+    "title": "Rust Consultant",
+    "description": "Consulting Rust advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "Rust",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-09-01",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 57,
+    "title": "Innovation PHP Engineer",
+    "description": "Work on cutting-edge PHP technologies. Startup environment, equity-focused.",
+    "technical_role": "PHP",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-10-02",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 58,
+    "title": "Reliable SQL Developer",
+    "description": "We are hiring a reliable SQL engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "SQL",
+    "legitimate": true,
+    "compensation": "$332,000/yr",
+    "posted_date": "2026-11-03",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 59,
+    "title": "Top PostgreSQL Engineer",
+    "description": "Top-tier PostgreSQL engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "PostgreSQL",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-12-04",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 60,
+    "title": "Senior Docker Engineer",
+    "description": "We are seeking an experienced Docker engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "Docker",
+    "legitimate": true,
+    "compensation": "$420,000/yr",
+    "posted_date": "2026-01-05",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 61,
+    "title": "Podman Developer",
+    "description": "Hiring Podman. Must have 5+ years experience. Send resume today!",
+    "technical_role": "Podman",
+    "legitimate": true,
+    "compensation": "$273,000/yr",
+    "posted_date": "2026-02-06",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 62,
+    "title": "AWS Engineer",
+    "description": "We need a AWS ASAP. Vague details but good pay.",
+    "technical_role": "AWS",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-03-07",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 63,
+    "title": "Lead networking Architect",
+    "description": "Lead architectural design for networking systems. Strategic role with significant impact.",
+    "technical_role": "networking",
+    "legitimate": true,
+    "compensation": "$591,000/yr",
+    "posted_date": "2026-04-08",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 64,
+    "title": "APIs Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in APIs and related tools.",
+    "technical_role": "APIs",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-05-09",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 65,
+    "title": "Principal integrations Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "integrations",
+    "legitimate": true,
+    "compensation": "$830,000/yr + equity",
+    "posted_date": "2026-06-10",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 66,
+    "title": "security Consultant",
+    "description": "Consulting security advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "security",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-07-11",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 67,
+    "title": "Innovation infrastructure Engineer",
+    "description": "Work on cutting-edge infrastructure technologies. Startup environment, equity-focused.",
+    "technical_role": "infrastructure",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-08-12",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 68,
+    "title": "Reliable software engineering Developer",
+    "description": "We are hiring a reliable software engineering engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "software engineering",
+    "legitimate": true,
+    "compensation": "$372,000/yr",
+    "posted_date": "2026-09-13",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 69,
+    "title": "Top database engineering Engineer",
+    "description": "Top-tier database engineering engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "database engineering",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-10-14",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 70,
+    "title": "Senior Rust Engineer",
+    "description": "We are seeking an experienced Rust engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "Rust",
+    "legitimate": true,
+    "compensation": "$470,000/yr",
+    "posted_date": "2026-11-15",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 71,
+    "title": "PHP Developer",
+    "description": "Hiring PHP. Must have 5+ years experience. Send resume today!",
+    "technical_role": "PHP",
+    "legitimate": true,
+    "compensation": "$303,000/yr",
+    "posted_date": "2026-12-16",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 72,
+    "title": "SQL Engineer",
+    "description": "We need a SQL ASAP. Vague details but good pay.",
+    "technical_role": "SQL",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-01-17",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 73,
+    "title": "Lead PostgreSQL Architect",
+    "description": "Lead architectural design for PostgreSQL systems. Strategic role with significant impact.",
+    "technical_role": "PostgreSQL",
+    "legitimate": true,
+    "compensation": "$661,000/yr",
+    "posted_date": "2026-02-18",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 74,
+    "title": "Docker Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in Docker and related tools.",
+    "technical_role": "Docker",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-03-19",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 75,
+    "title": "Principal Podman Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "Podman",
+    "legitimate": true,
+    "compensation": "$930,000/yr + equity",
+    "posted_date": "2026-04-20",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 76,
+    "title": "AWS Consultant",
+    "description": "Consulting AWS advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "AWS",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-05-21",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 77,
+    "title": "Innovation networking Engineer",
+    "description": "Work on cutting-edge networking technologies. Startup environment, equity-focused.",
+    "technical_role": "networking",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-06-22",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 78,
+    "title": "Reliable APIs Developer",
+    "description": "We are hiring a reliable APIs engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "APIs",
+    "legitimate": true,
+    "compensation": "$412,000/yr",
+    "posted_date": "2026-07-23",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 79,
+    "title": "Top integrations Engineer",
+    "description": "Top-tier integrations engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "integrations",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-08-24",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 80,
+    "title": "Senior security Engineer",
+    "description": "We are seeking an experienced security engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "security",
+    "legitimate": true,
+    "compensation": "$520,000/yr",
+    "posted_date": "2026-09-25",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 81,
+    "title": "infrastructure Developer",
+    "description": "Hiring infrastructure. Must have 5+ years experience. Send resume today!",
+    "technical_role": "infrastructure",
+    "legitimate": true,
+    "compensation": "$333,000/yr",
+    "posted_date": "2026-10-26",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 82,
+    "title": "software engineering Engineer",
+    "description": "We need a software engineering ASAP. Vague details but good pay.",
+    "technical_role": "software engineering",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-11-27",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 83,
+    "title": "Lead database engineering Architect",
+    "description": "Lead architectural design for database engineering systems. Strategic role with significant impact.",
+    "technical_role": "database engineering",
+    "legitimate": true,
+    "compensation": "$731,000/yr",
+    "posted_date": "2026-12-28",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 84,
+    "title": "Rust Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in Rust and related tools.",
+    "technical_role": "Rust",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-01-01",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 85,
+    "title": "Principal PHP Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "PHP",
+    "legitimate": true,
+    "compensation": "$1,030,000/yr + equity",
+    "posted_date": "2026-02-02",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 86,
+    "title": "SQL Consultant",
+    "description": "Consulting SQL advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "SQL",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-03-03",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 87,
+    "title": "Innovation PostgreSQL Engineer",
+    "description": "Work on cutting-edge PostgreSQL technologies. Startup environment, equity-focused.",
+    "technical_role": "PostgreSQL",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-04-04",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 88,
+    "title": "Reliable Docker Developer",
+    "description": "We are hiring a reliable Docker engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "Docker",
+    "legitimate": true,
+    "compensation": "$452,000/yr",
+    "posted_date": "2026-05-05",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 89,
+    "title": "Top Podman Engineer",
+    "description": "Top-tier Podman engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "Podman",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-06-06",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 90,
+    "title": "Senior AWS Engineer",
+    "description": "We are seeking an experienced AWS engineer to join our team. Build scalable systems, work with modern tech stacks, and mentor junior staff.",
+    "technical_role": "AWS",
+    "legitimate": true,
+    "compensation": "$570,000/yr",
+    "posted_date": "2026-07-07",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 91,
+    "title": "networking Developer",
+    "description": "Hiring networking. Must have 5+ years experience. Send resume today!",
+    "technical_role": "networking",
+    "legitimate": true,
+    "compensation": "$363,000/yr",
+    "posted_date": "2026-08-08",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 92,
+    "title": "APIs Engineer",
+    "description": "We need a APIs ASAP. Vague details but good pay.",
+    "technical_role": "APIs",
+    "legitimate": false,
+    "compensation": "Competitive - call us",
+    "posted_date": "2026-09-09",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 93,
+    "title": "Lead integrations Architect",
+    "description": "Lead architectural design for integrations systems. Strategic role with significant impact.",
+    "technical_role": "integrations",
+    "legitimate": true,
+    "compensation": "$801,000/yr",
+    "posted_date": "2026-10-10",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 94,
+    "title": "security Specialist",
+    "description": "Specialist role. Limited details available. Must be expert in security and related tools.",
+    "technical_role": "security",
+    "legitimate": false,
+    "compensation": "Salary negotiable - ask recruiter",
+    "posted_date": "2026-11-11",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 95,
+    "title": "Principal infrastructure Engineer",
+    "description": "Senior individual contributor role. Deep technical expertise required. Equity included.",
+    "technical_role": "infrastructure",
+    "legitimate": true,
+    "compensation": "$1,130,000/yr + equity",
+    "posted_date": "2026-12-12",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 96,
+    "title": "software engineering Consultant",
+    "description": "Consulting software engineering advice to multiple clients. Flexible arrangement, remote eligible.",
+    "technical_role": "software engineering",
+    "legitimate": false,
+    "compensation": "Per-project rate",
+    "posted_date": "2026-01-13",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 97,
+    "title": "Innovation database engineering Engineer",
+    "description": "Work on cutting-edge database engineering technologies. Startup environment, equity-focused.",
+    "technical_role": "database engineering",
+    "legitimate": false,
+    "compensation": "Equity + small stipend",
+    "posted_date": "2026-02-14",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 98,
+    "title": "Reliable Rust Developer",
+    "description": "We are hiring a reliable Rust engineer. Stable team, good benefits, long-term contract.",
+    "technical_role": "Rust",
+    "legitimate": true,
+    "compensation": "$492,000/yr",
+    "posted_date": "2026-03-15",
+    "source": "synthetic-recruiter-dataset"
+  },
+  {
+    "job_id": 99,
+    "title": "Top PHP Engineer",
+    "description": "Top-tier PHP engineer needed. Must match quickly or opportunity disappears.",
+    "technical_role": "PHP",
+    "legitimate": false,
+    "compensation": "High but with unrealistic deadline",
+    "posted_date": "2026-04-16",
+    "source": "synthetic-recruiter-dataset"
+  }
+]

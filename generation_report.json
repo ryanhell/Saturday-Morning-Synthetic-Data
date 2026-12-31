@@ -1,0 +1,42 @@
+{
+  "generation_timestamp": "2026-12-31T10:21:28.179299Z",
+  "roster_path": "./seed/characters.json",
+  "characters_evaluated": 41,
+  "active_recruiters": 40,
+  "active_agencies": 25,
+  "active_jobs": 100,
+  "active_emails": 200,
+  "active_scenarios": 20,
+  "unfit_reserves": 1,
+  "characters_with_verified_images": 40,
+  "characters_no_qualifying_image": 1,
+  "image_download_stats": {
+    "attempted": 41,
+    "succeeded": 40,
+    "failed": 1
+  },
+  "technical_roles": [
+    "Rust",
+    "PHP",
+    "SQL",
+    "PostgreSQL",
+    "Docker",
+    "Podman",
+    "AWS",
+    "networking",
+    "APIs",
+    "integrations",
+    "security",
+    "infrastructure",
+    "software engineering",
+    "database engineering"
+  ],
+  "generation_notes": [
+    "All data is synthetic \u2014 .test domains only",
+    "All recruiter profiles, behavioral attributes, agencies, job postings, and email communications are synthetic. Email addresses use reserved .test domains. The 40 downloaded image files are real-person actor headshots sourced through the TVmaze API and are classified as actor_headshot, not character_image. These photographs are retained solely as visual assets for synthetic MVP testing.",
+    "Image verification via TVmaze API \u2014 success/failure recorded",
+    "Characters without images moved to unfit_reserves/characters.json",
+    "All send_enabled: false by construction",
+    "Behavioral scenarios for MVP end-to-end testing"
+  ]
+}

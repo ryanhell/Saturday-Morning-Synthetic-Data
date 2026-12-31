@@ -1,0 +1,5 @@
+We are grateful to have grown up surrounded by some of the most memorable and legendary entertainment ever created. These characters, personalities, and stories were part of our childhoods and remain fond memories for many of us.
+
+We thought it might be heartwarming to share a little of that nostalgia with others who could put it to a different use: synthetic data, schema placeholders, testing environments, demonstrations, and experimentation. Sometimes the best way to make a technical example a little more approachable is to populate it with familiar faces from the entertainment we grew up enjoying.
+
+This repository brings together a synthetic collection of entertainment-inspired recruiter profiles and associated JSON data. It is intended as a resource for learning, testing, and experimentation, not as an official representation of any entertainment property, studio, performer, or rights holder.

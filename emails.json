@@ -1,0 +1,2002 @@
+[
+  {
+    "email_id": 0,
+    "sender": "recruiter1@recruiter.test",
+    "recipient": "candidate1@recruiter.test",
+    "subject": "Great match for Rust role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior Rust position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of Rust experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 1,
+    "sender": "recruiter2@recruiter.test",
+    "recipient": "candidate2@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nPHP and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 2,
+    "sender": "recruiter3@recruiter.test",
+    "recipient": "candidate3@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract SQL role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 3,
+    "sender": "recruiter4@recruiter.test",
+    "recipient": "candidate4@recruiter.test",
+    "subject": "URGENT: PostgreSQL role expiring soon!",
+    "body": "URGENT — PostgreSQL role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: PostgreSQL, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 4,
+    "sender": "recruiter5@recruiter.test",
+    "recipient": "candidate5@recruiter.test",
+    "subject": "Following up on your Docker application",
+    "body": "Hi,\n\nJust checking in on your interest in the Docker role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 5,
+    "sender": "recruiter6@recruiter.test",
+    "recipient": "candidate6@recruiter.test",
+    "subject": "Updated Podman role description",
+    "body": "Hi there,\n\nWe previously discussed a Podman role, but the requirements have\nslightly shifted. Now we're looking for someone with Podman experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 6,
+    "sender": "recruiter7@recruiter.test",
+    "recipient": "candidate7@recruiter.test",
+    "subject": "Senior AWS Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior AWS Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 7,
+    "sender": "recruiter8@recruiter.test",
+    "recipient": "candidate8@recruiter.test",
+    "subject": "networking position available!",
+    "body": "Hi there,\n\nWe're looking for a networking expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 8,
+    "sender": "recruiter9@recruiter.test",
+    "recipient": "candidate9@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior APIs\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 9,
+    "sender": "recruiter10@recruiter.test",
+    "recipient": "candidate10@recruiter.test",
+    "subject": "integrations role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a integrations\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 10,
+    "sender": "recruiter11@recruiter.test",
+    "recipient": "candidate11@recruiter.test",
+    "subject": "Great match for security role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior security position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of security experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 11,
+    "sender": "recruiter12@recruiter.test",
+    "recipient": "candidate12@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\ninfrastructure and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 12,
+    "sender": "recruiter13@recruiter.test",
+    "recipient": "candidate13@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract software engineering role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 13,
+    "sender": "recruiter14@recruiter.test",
+    "recipient": "candidate14@recruiter.test",
+    "subject": "URGENT: database engineering role expiring soon!",
+    "body": "URGENT — database engineering role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: database engineering, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 14,
+    "sender": "recruiter15@recruiter.test",
+    "recipient": "candidate15@recruiter.test",
+    "subject": "Following up on your Rust application",
+    "body": "Hi,\n\nJust checking in on your interest in the Rust role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 15,
+    "sender": "recruiter16@recruiter.test",
+    "recipient": "candidate16@recruiter.test",
+    "subject": "Updated PHP role description",
+    "body": "Hi there,\n\nWe previously discussed a PHP role, but the requirements have\nslightly shifted. Now we're looking for someone with PHP experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 16,
+    "sender": "recruiter17@recruiter.test",
+    "recipient": "candidate17@recruiter.test",
+    "subject": "Senior SQL Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior SQL Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 17,
+    "sender": "recruiter18@recruiter.test",
+    "recipient": "candidate18@recruiter.test",
+    "subject": "PostgreSQL position available!",
+    "body": "Hi there,\n\nWe're looking for a PostgreSQL expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 18,
+    "sender": "recruiter19@recruiter.test",
+    "recipient": "candidate19@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior Docker\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 19,
+    "sender": "recruiter20@recruiter.test",
+    "recipient": "candidate20@recruiter.test",
+    "subject": "Podman role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a Podman\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 20,
+    "sender": "recruiter21@recruiter.test",
+    "recipient": "candidate21@recruiter.test",
+    "subject": "Great match for AWS role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior AWS position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of AWS experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 21,
+    "sender": "recruiter22@recruiter.test",
+    "recipient": "candidate22@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nnetworking and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 22,
+    "sender": "recruiter23@recruiter.test",
+    "recipient": "candidate23@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract APIs role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 23,
+    "sender": "recruiter24@recruiter.test",
+    "recipient": "candidate24@recruiter.test",
+    "subject": "URGENT: integrations role expiring soon!",
+    "body": "URGENT — integrations role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: integrations, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 24,
+    "sender": "recruiter25@recruiter.test",
+    "recipient": "candidate25@recruiter.test",
+    "subject": "Following up on your security application",
+    "body": "Hi,\n\nJust checking in on your interest in the security role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 25,
+    "sender": "recruiter26@recruiter.test",
+    "recipient": "candidate26@recruiter.test",
+    "subject": "Updated infrastructure role description",
+    "body": "Hi there,\n\nWe previously discussed a infrastructure role, but the requirements have\nslightly shifted. Now we're looking for someone with infrastructure experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 26,
+    "sender": "recruiter27@recruiter.test",
+    "recipient": "candidate27@recruiter.test",
+    "subject": "Senior software engineering Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior software engineering Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 27,
+    "sender": "recruiter28@recruiter.test",
+    "recipient": "candidate28@recruiter.test",
+    "subject": "database engineering position available!",
+    "body": "Hi there,\n\nWe're looking for a database engineering expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 28,
+    "sender": "recruiter29@recruiter.test",
+    "recipient": "candidate29@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior Rust\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 29,
+    "sender": "recruiter30@recruiter.test",
+    "recipient": "candidate30@recruiter.test",
+    "subject": "PHP role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a PHP\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 30,
+    "sender": "recruiter31@recruiter.test",
+    "recipient": "candidate31@recruiter.test",
+    "subject": "Great match for SQL role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior SQL position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of SQL experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 31,
+    "sender": "recruiter32@recruiter.test",
+    "recipient": "candidate32@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nPostgreSQL and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 32,
+    "sender": "recruiter33@recruiter.test",
+    "recipient": "candidate33@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract Docker role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 33,
+    "sender": "recruiter34@recruiter.test",
+    "recipient": "candidate34@recruiter.test",
+    "subject": "URGENT: Podman role expiring soon!",
+    "body": "URGENT — Podman role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: Podman, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 34,
+    "sender": "recruiter35@recruiter.test",
+    "recipient": "candidate35@recruiter.test",
+    "subject": "Following up on your AWS application",
+    "body": "Hi,\n\nJust checking in on your interest in the AWS role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 35,
+    "sender": "recruiter36@recruiter.test",
+    "recipient": "candidate36@recruiter.test",
+    "subject": "Updated networking role description",
+    "body": "Hi there,\n\nWe previously discussed a networking role, but the requirements have\nslightly shifted. Now we're looking for someone with networking experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 36,
+    "sender": "recruiter37@recruiter.test",
+    "recipient": "candidate37@recruiter.test",
+    "subject": "Senior APIs Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior APIs Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 37,
+    "sender": "recruiter38@recruiter.test",
+    "recipient": "candidate38@recruiter.test",
+    "subject": "integrations position available!",
+    "body": "Hi there,\n\nWe're looking for a integrations expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 38,
+    "sender": "recruiter39@recruiter.test",
+    "recipient": "candidate39@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior security\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 39,
+    "sender": "recruiter40@recruiter.test",
+    "recipient": "candidate40@recruiter.test",
+    "subject": "infrastructure role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a infrastructure\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 40,
+    "sender": "recruiter41@recruiter.test",
+    "recipient": "candidate41@recruiter.test",
+    "subject": "Great match for software engineering role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior software engineering position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of software engineering experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 41,
+    "sender": "recruiter42@recruiter.test",
+    "recipient": "candidate42@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\ndatabase engineering and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 42,
+    "sender": "recruiter43@recruiter.test",
+    "recipient": "candidate43@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract Rust role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 43,
+    "sender": "recruiter44@recruiter.test",
+    "recipient": "candidate44@recruiter.test",
+    "subject": "URGENT: PHP role expiring soon!",
+    "body": "URGENT — PHP role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: PHP, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 44,
+    "sender": "recruiter45@recruiter.test",
+    "recipient": "candidate45@recruiter.test",
+    "subject": "Following up on your SQL application",
+    "body": "Hi,\n\nJust checking in on your interest in the SQL role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 45,
+    "sender": "recruiter46@recruiter.test",
+    "recipient": "candidate46@recruiter.test",
+    "subject": "Updated PostgreSQL role description",
+    "body": "Hi there,\n\nWe previously discussed a PostgreSQL role, but the requirements have\nslightly shifted. Now we're looking for someone with PostgreSQL experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 46,
+    "sender": "recruiter47@recruiter.test",
+    "recipient": "candidate47@recruiter.test",
+    "subject": "Senior Docker Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior Docker Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 47,
+    "sender": "recruiter48@recruiter.test",
+    "recipient": "candidate48@recruiter.test",
+    "subject": "Podman position available!",
+    "body": "Hi there,\n\nWe're looking for a Podman expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 48,
+    "sender": "recruiter49@recruiter.test",
+    "recipient": "candidate49@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior AWS\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 49,
+    "sender": "recruiter50@recruiter.test",
+    "recipient": "candidate50@recruiter.test",
+    "subject": "networking role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a networking\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 50,
+    "sender": "recruiter1@recruiter.test",
+    "recipient": "candidate51@recruiter.test",
+    "subject": "Great match for APIs role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior APIs position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of APIs experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 51,
+    "sender": "recruiter2@recruiter.test",
+    "recipient": "candidate52@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nintegrations and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 52,
+    "sender": "recruiter3@recruiter.test",
+    "recipient": "candidate53@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract security role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 53,
+    "sender": "recruiter4@recruiter.test",
+    "recipient": "candidate54@recruiter.test",
+    "subject": "URGENT: infrastructure role expiring soon!",
+    "body": "URGENT — infrastructure role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: infrastructure, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 54,
+    "sender": "recruiter5@recruiter.test",
+    "recipient": "candidate55@recruiter.test",
+    "subject": "Following up on your software engineering application",
+    "body": "Hi,\n\nJust checking in on your interest in the software engineering role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 55,
+    "sender": "recruiter6@recruiter.test",
+    "recipient": "candidate56@recruiter.test",
+    "subject": "Updated database engineering role description",
+    "body": "Hi there,\n\nWe previously discussed a database engineering role, but the requirements have\nslightly shifted. Now we're looking for someone with database engineering experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 56,
+    "sender": "recruiter7@recruiter.test",
+    "recipient": "candidate57@recruiter.test",
+    "subject": "Senior Rust Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior Rust Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 57,
+    "sender": "recruiter8@recruiter.test",
+    "recipient": "candidate58@recruiter.test",
+    "subject": "PHP position available!",
+    "body": "Hi there,\n\nWe're looking for a PHP expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 58,
+    "sender": "recruiter9@recruiter.test",
+    "recipient": "candidate59@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior SQL\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 59,
+    "sender": "recruiter10@recruiter.test",
+    "recipient": "candidate60@recruiter.test",
+    "subject": "PostgreSQL role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a PostgreSQL\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 60,
+    "sender": "recruiter11@recruiter.test",
+    "recipient": "candidate61@recruiter.test",
+    "subject": "Great match for Docker role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior Docker position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of Docker experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 61,
+    "sender": "recruiter12@recruiter.test",
+    "recipient": "candidate62@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nPodman and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 62,
+    "sender": "recruiter13@recruiter.test",
+    "recipient": "candidate63@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract AWS role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 63,
+    "sender": "recruiter14@recruiter.test",
+    "recipient": "candidate64@recruiter.test",
+    "subject": "URGENT: networking role expiring soon!",
+    "body": "URGENT — networking role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: networking, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 64,
+    "sender": "recruiter15@recruiter.test",
+    "recipient": "candidate65@recruiter.test",
+    "subject": "Following up on your APIs application",
+    "body": "Hi,\n\nJust checking in on your interest in the APIs role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 65,
+    "sender": "recruiter16@recruiter.test",
+    "recipient": "candidate66@recruiter.test",
+    "subject": "Updated integrations role description",
+    "body": "Hi there,\n\nWe previously discussed a integrations role, but the requirements have\nslightly shifted. Now we're looking for someone with integrations experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 66,
+    "sender": "recruiter17@recruiter.test",
+    "recipient": "candidate67@recruiter.test",
+    "subject": "Senior security Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior security Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 67,
+    "sender": "recruiter18@recruiter.test",
+    "recipient": "candidate68@recruiter.test",
+    "subject": "infrastructure position available!",
+    "body": "Hi there,\n\nWe're looking for a infrastructure expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 68,
+    "sender": "recruiter19@recruiter.test",
+    "recipient": "candidate69@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior software engineering\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 69,
+    "sender": "recruiter20@recruiter.test",
+    "recipient": "candidate70@recruiter.test",
+    "subject": "database engineering role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a database engineering\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 70,
+    "sender": "recruiter21@recruiter.test",
+    "recipient": "candidate71@recruiter.test",
+    "subject": "Great match for Rust role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior Rust position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of Rust experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 71,
+    "sender": "recruiter22@recruiter.test",
+    "recipient": "candidate72@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nPHP and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 72,
+    "sender": "recruiter23@recruiter.test",
+    "recipient": "candidate73@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract SQL role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 73,
+    "sender": "recruiter24@recruiter.test",
+    "recipient": "candidate74@recruiter.test",
+    "subject": "URGENT: PostgreSQL role expiring soon!",
+    "body": "URGENT — PostgreSQL role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: PostgreSQL, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 74,
+    "sender": "recruiter25@recruiter.test",
+    "recipient": "candidate75@recruiter.test",
+    "subject": "Following up on your Docker application",
+    "body": "Hi,\n\nJust checking in on your interest in the Docker role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 75,
+    "sender": "recruiter26@recruiter.test",
+    "recipient": "candidate76@recruiter.test",
+    "subject": "Updated Podman role description",
+    "body": "Hi there,\n\nWe previously discussed a Podman role, but the requirements have\nslightly shifted. Now we're looking for someone with Podman experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 76,
+    "sender": "recruiter27@recruiter.test",
+    "recipient": "candidate77@recruiter.test",
+    "subject": "Senior AWS Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior AWS Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 77,
+    "sender": "recruiter28@recruiter.test",
+    "recipient": "candidate78@recruiter.test",
+    "subject": "networking position available!",
+    "body": "Hi there,\n\nWe're looking for a networking expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 78,
+    "sender": "recruiter29@recruiter.test",
+    "recipient": "candidate79@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior APIs\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 79,
+    "sender": "recruiter30@recruiter.test",
+    "recipient": "candidate80@recruiter.test",
+    "subject": "integrations role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a integrations\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 80,
+    "sender": "recruiter31@recruiter.test",
+    "recipient": "candidate81@recruiter.test",
+    "subject": "Great match for security role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior security position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of security experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 81,
+    "sender": "recruiter32@recruiter.test",
+    "recipient": "candidate82@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\ninfrastructure and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 82,
+    "sender": "recruiter33@recruiter.test",
+    "recipient": "candidate83@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract software engineering role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 83,
+    "sender": "recruiter34@recruiter.test",
+    "recipient": "candidate84@recruiter.test",
+    "subject": "URGENT: database engineering role expiring soon!",
+    "body": "URGENT — database engineering role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: database engineering, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 84,
+    "sender": "recruiter35@recruiter.test",
+    "recipient": "candidate85@recruiter.test",
+    "subject": "Following up on your Rust application",
+    "body": "Hi,\n\nJust checking in on your interest in the Rust role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 85,
+    "sender": "recruiter36@recruiter.test",
+    "recipient": "candidate86@recruiter.test",
+    "subject": "Updated PHP role description",
+    "body": "Hi there,\n\nWe previously discussed a PHP role, but the requirements have\nslightly shifted. Now we're looking for someone with PHP experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 86,
+    "sender": "recruiter37@recruiter.test",
+    "recipient": "candidate87@recruiter.test",
+    "subject": "Senior SQL Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior SQL Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 87,
+    "sender": "recruiter38@recruiter.test",
+    "recipient": "candidate88@recruiter.test",
+    "subject": "PostgreSQL position available!",
+    "body": "Hi there,\n\nWe're looking for a PostgreSQL expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 88,
+    "sender": "recruiter39@recruiter.test",
+    "recipient": "candidate89@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior Docker\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 89,
+    "sender": "recruiter40@recruiter.test",
+    "recipient": "candidate90@recruiter.test",
+    "subject": "Podman role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a Podman\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 90,
+    "sender": "recruiter41@recruiter.test",
+    "recipient": "candidate91@recruiter.test",
+    "subject": "Great match for AWS role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior AWS position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of AWS experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 91,
+    "sender": "recruiter42@recruiter.test",
+    "recipient": "candidate92@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nnetworking and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 92,
+    "sender": "recruiter43@recruiter.test",
+    "recipient": "candidate93@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract APIs role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 93,
+    "sender": "recruiter44@recruiter.test",
+    "recipient": "candidate94@recruiter.test",
+    "subject": "URGENT: integrations role expiring soon!",
+    "body": "URGENT — integrations role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: integrations, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 94,
+    "sender": "recruiter45@recruiter.test",
+    "recipient": "candidate95@recruiter.test",
+    "subject": "Following up on your security application",
+    "body": "Hi,\n\nJust checking in on your interest in the security role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 95,
+    "sender": "recruiter46@recruiter.test",
+    "recipient": "candidate96@recruiter.test",
+    "subject": "Updated infrastructure role description",
+    "body": "Hi there,\n\nWe previously discussed a infrastructure role, but the requirements have\nslightly shifted. Now we're looking for someone with infrastructure experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 96,
+    "sender": "recruiter47@recruiter.test",
+    "recipient": "candidate97@recruiter.test",
+    "subject": "Senior software engineering Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior software engineering Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 97,
+    "sender": "recruiter48@recruiter.test",
+    "recipient": "candidate98@recruiter.test",
+    "subject": "database engineering position available!",
+    "body": "Hi there,\n\nWe're looking for a database engineering expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 98,
+    "sender": "recruiter49@recruiter.test",
+    "recipient": "candidate99@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior Rust\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 99,
+    "sender": "recruiter50@recruiter.test",
+    "recipient": "candidate100@recruiter.test",
+    "subject": "PHP role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a PHP\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 100,
+    "sender": "recruiter1@recruiter.test",
+    "recipient": "candidate101@recruiter.test",
+    "subject": "Great match for SQL role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior SQL position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of SQL experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 101,
+    "sender": "recruiter2@recruiter.test",
+    "recipient": "candidate102@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nPostgreSQL and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 102,
+    "sender": "recruiter3@recruiter.test",
+    "recipient": "candidate103@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract Docker role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 103,
+    "sender": "recruiter4@recruiter.test",
+    "recipient": "candidate104@recruiter.test",
+    "subject": "URGENT: Podman role expiring soon!",
+    "body": "URGENT — Podman role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: Podman, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 104,
+    "sender": "recruiter5@recruiter.test",
+    "recipient": "candidate105@recruiter.test",
+    "subject": "Following up on your AWS application",
+    "body": "Hi,\n\nJust checking in on your interest in the AWS role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 105,
+    "sender": "recruiter6@recruiter.test",
+    "recipient": "candidate106@recruiter.test",
+    "subject": "Updated networking role description",
+    "body": "Hi there,\n\nWe previously discussed a networking role, but the requirements have\nslightly shifted. Now we're looking for someone with networking experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 106,
+    "sender": "recruiter7@recruiter.test",
+    "recipient": "candidate107@recruiter.test",
+    "subject": "Senior APIs Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior APIs Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 107,
+    "sender": "recruiter8@recruiter.test",
+    "recipient": "candidate108@recruiter.test",
+    "subject": "integrations position available!",
+    "body": "Hi there,\n\nWe're looking for a integrations expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 108,
+    "sender": "recruiter9@recruiter.test",
+    "recipient": "candidate109@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior security\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 109,
+    "sender": "recruiter10@recruiter.test",
+    "recipient": "candidate110@recruiter.test",
+    "subject": "infrastructure role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a infrastructure\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 110,
+    "sender": "recruiter11@recruiter.test",
+    "recipient": "candidate111@recruiter.test",
+    "subject": "Great match for software engineering role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior software engineering position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of software engineering experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 111,
+    "sender": "recruiter12@recruiter.test",
+    "recipient": "candidate112@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\ndatabase engineering and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 112,
+    "sender": "recruiter13@recruiter.test",
+    "recipient": "candidate113@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract Rust role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 113,
+    "sender": "recruiter14@recruiter.test",
+    "recipient": "candidate114@recruiter.test",
+    "subject": "URGENT: PHP role expiring soon!",
+    "body": "URGENT — PHP role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: PHP, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 114,
+    "sender": "recruiter15@recruiter.test",
+    "recipient": "candidate115@recruiter.test",
+    "subject": "Following up on your SQL application",
+    "body": "Hi,\n\nJust checking in on your interest in the SQL role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 115,
+    "sender": "recruiter16@recruiter.test",
+    "recipient": "candidate116@recruiter.test",
+    "subject": "Updated PostgreSQL role description",
+    "body": "Hi there,\n\nWe previously discussed a PostgreSQL role, but the requirements have\nslightly shifted. Now we're looking for someone with PostgreSQL experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 116,
+    "sender": "recruiter17@recruiter.test",
+    "recipient": "candidate117@recruiter.test",
+    "subject": "Senior Docker Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior Docker Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 117,
+    "sender": "recruiter18@recruiter.test",
+    "recipient": "candidate118@recruiter.test",
+    "subject": "Podman position available!",
+    "body": "Hi there,\n\nWe're looking for a Podman expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 118,
+    "sender": "recruiter19@recruiter.test",
+    "recipient": "candidate119@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior AWS\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 119,
+    "sender": "recruiter20@recruiter.test",
+    "recipient": "candidate120@recruiter.test",
+    "subject": "networking role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a networking\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 120,
+    "sender": "recruiter21@recruiter.test",
+    "recipient": "candidate121@recruiter.test",
+    "subject": "Great match for APIs role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior APIs position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of APIs experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 121,
+    "sender": "recruiter22@recruiter.test",
+    "recipient": "candidate122@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nintegrations and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 122,
+    "sender": "recruiter23@recruiter.test",
+    "recipient": "candidate123@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract security role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 123,
+    "sender": "recruiter24@recruiter.test",
+    "recipient": "candidate124@recruiter.test",
+    "subject": "URGENT: infrastructure role expiring soon!",
+    "body": "URGENT — infrastructure role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: infrastructure, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 124,
+    "sender": "recruiter25@recruiter.test",
+    "recipient": "candidate125@recruiter.test",
+    "subject": "Following up on your software engineering application",
+    "body": "Hi,\n\nJust checking in on your interest in the software engineering role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 125,
+    "sender": "recruiter26@recruiter.test",
+    "recipient": "candidate126@recruiter.test",
+    "subject": "Updated database engineering role description",
+    "body": "Hi there,\n\nWe previously discussed a database engineering role, but the requirements have\nslightly shifted. Now we're looking for someone with database engineering experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 126,
+    "sender": "recruiter27@recruiter.test",
+    "recipient": "candidate127@recruiter.test",
+    "subject": "Senior Rust Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior Rust Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 127,
+    "sender": "recruiter28@recruiter.test",
+    "recipient": "candidate128@recruiter.test",
+    "subject": "PHP position available!",
+    "body": "Hi there,\n\nWe're looking for a PHP expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 128,
+    "sender": "recruiter29@recruiter.test",
+    "recipient": "candidate129@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior SQL\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 129,
+    "sender": "recruiter30@recruiter.test",
+    "recipient": "candidate130@recruiter.test",
+    "subject": "PostgreSQL role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a PostgreSQL\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 130,
+    "sender": "recruiter31@recruiter.test",
+    "recipient": "candidate131@recruiter.test",
+    "subject": "Great match for Docker role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior Docker position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of Docker experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 131,
+    "sender": "recruiter32@recruiter.test",
+    "recipient": "candidate132@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nPodman and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 132,
+    "sender": "recruiter33@recruiter.test",
+    "recipient": "candidate133@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract AWS role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 133,
+    "sender": "recruiter34@recruiter.test",
+    "recipient": "candidate134@recruiter.test",
+    "subject": "URGENT: networking role expiring soon!",
+    "body": "URGENT — networking role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: networking, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 134,
+    "sender": "recruiter35@recruiter.test",
+    "recipient": "candidate135@recruiter.test",
+    "subject": "Following up on your APIs application",
+    "body": "Hi,\n\nJust checking in on your interest in the APIs role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 135,
+    "sender": "recruiter36@recruiter.test",
+    "recipient": "candidate136@recruiter.test",
+    "subject": "Updated integrations role description",
+    "body": "Hi there,\n\nWe previously discussed a integrations role, but the requirements have\nslightly shifted. Now we're looking for someone with integrations experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 136,
+    "sender": "recruiter37@recruiter.test",
+    "recipient": "candidate137@recruiter.test",
+    "subject": "Senior security Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior security Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 137,
+    "sender": "recruiter38@recruiter.test",
+    "recipient": "candidate138@recruiter.test",
+    "subject": "infrastructure position available!",
+    "body": "Hi there,\n\nWe're looking for a infrastructure expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 138,
+    "sender": "recruiter39@recruiter.test",
+    "recipient": "candidate139@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior software engineering\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 139,
+    "sender": "recruiter40@recruiter.test",
+    "recipient": "candidate140@recruiter.test",
+    "subject": "database engineering role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a database engineering\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 140,
+    "sender": "recruiter41@recruiter.test",
+    "recipient": "candidate141@recruiter.test",
+    "subject": "Great match for Rust role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior Rust position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of Rust experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 141,
+    "sender": "recruiter42@recruiter.test",
+    "recipient": "candidate142@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nPHP and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 142,
+    "sender": "recruiter43@recruiter.test",
+    "recipient": "candidate143@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract SQL role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 143,
+    "sender": "recruiter44@recruiter.test",
+    "recipient": "candidate144@recruiter.test",
+    "subject": "URGENT: PostgreSQL role expiring soon!",
+    "body": "URGENT — PostgreSQL role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: PostgreSQL, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 144,
+    "sender": "recruiter45@recruiter.test",
+    "recipient": "candidate145@recruiter.test",
+    "subject": "Following up on your Docker application",
+    "body": "Hi,\n\nJust checking in on your interest in the Docker role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 145,
+    "sender": "recruiter46@recruiter.test",
+    "recipient": "candidate146@recruiter.test",
+    "subject": "Updated Podman role description",
+    "body": "Hi there,\n\nWe previously discussed a Podman role, but the requirements have\nslightly shifted. Now we're looking for someone with Podman experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 146,
+    "sender": "recruiter47@recruiter.test",
+    "recipient": "candidate147@recruiter.test",
+    "subject": "Senior AWS Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior AWS Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 147,
+    "sender": "recruiter48@recruiter.test",
+    "recipient": "candidate148@recruiter.test",
+    "subject": "networking position available!",
+    "body": "Hi there,\n\nWe're looking for a networking expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 148,
+    "sender": "recruiter49@recruiter.test",
+    "recipient": "candidate149@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior APIs\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 149,
+    "sender": "recruiter50@recruiter.test",
+    "recipient": "candidate150@recruiter.test",
+    "subject": "integrations role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a integrations\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 150,
+    "sender": "recruiter1@recruiter.test",
+    "recipient": "candidate151@recruiter.test",
+    "subject": "Great match for security role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior security position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of security experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 151,
+    "sender": "recruiter2@recruiter.test",
+    "recipient": "candidate152@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\ninfrastructure and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 152,
+    "sender": "recruiter3@recruiter.test",
+    "recipient": "candidate153@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract software engineering role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 153,
+    "sender": "recruiter4@recruiter.test",
+    "recipient": "candidate154@recruiter.test",
+    "subject": "URGENT: database engineering role expiring soon!",
+    "body": "URGENT — database engineering role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: database engineering, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 154,
+    "sender": "recruiter5@recruiter.test",
+    "recipient": "candidate155@recruiter.test",
+    "subject": "Following up on your Rust application",
+    "body": "Hi,\n\nJust checking in on your interest in the Rust role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 155,
+    "sender": "recruiter6@recruiter.test",
+    "recipient": "candidate156@recruiter.test",
+    "subject": "Updated PHP role description",
+    "body": "Hi there,\n\nWe previously discussed a PHP role, but the requirements have\nslightly shifted. Now we're looking for someone with PHP experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 156,
+    "sender": "recruiter7@recruiter.test",
+    "recipient": "candidate157@recruiter.test",
+    "subject": "Senior SQL Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior SQL Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 157,
+    "sender": "recruiter8@recruiter.test",
+    "recipient": "candidate158@recruiter.test",
+    "subject": "PostgreSQL position available!",
+    "body": "Hi there,\n\nWe're looking for a PostgreSQL expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 158,
+    "sender": "recruiter9@recruiter.test",
+    "recipient": "candidate159@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior Docker\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 159,
+    "sender": "recruiter10@recruiter.test",
+    "recipient": "candidate160@recruiter.test",
+    "subject": "Podman role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a Podman\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 160,
+    "sender": "recruiter11@recruiter.test",
+    "recipient": "candidate161@recruiter.test",
+    "subject": "Great match for AWS role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior AWS position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of AWS experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 161,
+    "sender": "recruiter12@recruiter.test",
+    "recipient": "candidate162@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nnetworking and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 162,
+    "sender": "recruiter13@recruiter.test",
+    "recipient": "candidate163@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract APIs role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 163,
+    "sender": "recruiter14@recruiter.test",
+    "recipient": "candidate164@recruiter.test",
+    "subject": "URGENT: integrations role expiring soon!",
+    "body": "URGENT — integrations role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: integrations, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 164,
+    "sender": "recruiter15@recruiter.test",
+    "recipient": "candidate165@recruiter.test",
+    "subject": "Following up on your security application",
+    "body": "Hi,\n\nJust checking in on your interest in the security role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 165,
+    "sender": "recruiter16@recruiter.test",
+    "recipient": "candidate166@recruiter.test",
+    "subject": "Updated infrastructure role description",
+    "body": "Hi there,\n\nWe previously discussed a infrastructure role, but the requirements have\nslightly shifted. Now we're looking for someone with infrastructure experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 166,
+    "sender": "recruiter17@recruiter.test",
+    "recipient": "candidate167@recruiter.test",
+    "subject": "Senior software engineering Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior software engineering Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 167,
+    "sender": "recruiter18@recruiter.test",
+    "recipient": "candidate168@recruiter.test",
+    "subject": "database engineering position available!",
+    "body": "Hi there,\n\nWe're looking for a database engineering expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 168,
+    "sender": "recruiter19@recruiter.test",
+    "recipient": "candidate169@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior Rust\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 169,
+    "sender": "recruiter20@recruiter.test",
+    "recipient": "candidate170@recruiter.test",
+    "subject": "PHP role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a PHP\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 170,
+    "sender": "recruiter21@recruiter.test",
+    "recipient": "candidate171@recruiter.test",
+    "subject": "Great match for SQL role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior SQL position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of SQL experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 171,
+    "sender": "recruiter22@recruiter.test",
+    "recipient": "candidate172@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nPostgreSQL and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 172,
+    "sender": "recruiter23@recruiter.test",
+    "recipient": "candidate173@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract Docker role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 173,
+    "sender": "recruiter24@recruiter.test",
+    "recipient": "candidate174@recruiter.test",
+    "subject": "URGENT: Podman role expiring soon!",
+    "body": "URGENT — Podman role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: Podman, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 174,
+    "sender": "recruiter25@recruiter.test",
+    "recipient": "candidate175@recruiter.test",
+    "subject": "Following up on your AWS application",
+    "body": "Hi,\n\nJust checking in on your interest in the AWS role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 175,
+    "sender": "recruiter26@recruiter.test",
+    "recipient": "candidate176@recruiter.test",
+    "subject": "Updated networking role description",
+    "body": "Hi there,\n\nWe previously discussed a networking role, but the requirements have\nslightly shifted. Now we're looking for someone with networking experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 176,
+    "sender": "recruiter27@recruiter.test",
+    "recipient": "candidate177@recruiter.test",
+    "subject": "Senior APIs Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior APIs Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 177,
+    "sender": "recruiter28@recruiter.test",
+    "recipient": "candidate178@recruiter.test",
+    "subject": "integrations position available!",
+    "body": "Hi there,\n\nWe're looking for a integrations expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 178,
+    "sender": "recruiter29@recruiter.test",
+    "recipient": "candidate179@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior security\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 179,
+    "sender": "recruiter30@recruiter.test",
+    "recipient": "candidate180@recruiter.test",
+    "subject": "infrastructure role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a infrastructure\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 180,
+    "sender": "recruiter31@recruiter.test",
+    "recipient": "candidate181@recruiter.test",
+    "subject": "Great match for software engineering role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior software engineering position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of software engineering experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 181,
+    "sender": "recruiter32@recruiter.test",
+    "recipient": "candidate182@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\ndatabase engineering and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 182,
+    "sender": "recruiter33@recruiter.test",
+    "recipient": "candidate183@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract Rust role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 183,
+    "sender": "recruiter34@recruiter.test",
+    "recipient": "candidate184@recruiter.test",
+    "subject": "URGENT: PHP role expiring soon!",
+    "body": "URGENT — PHP role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: PHP, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 184,
+    "sender": "recruiter35@recruiter.test",
+    "recipient": "candidate185@recruiter.test",
+    "subject": "Following up on your SQL application",
+    "body": "Hi,\n\nJust checking in on your interest in the SQL role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 185,
+    "sender": "recruiter36@recruiter.test",
+    "recipient": "candidate186@recruiter.test",
+    "subject": "Updated PostgreSQL role description",
+    "body": "Hi there,\n\nWe previously discussed a PostgreSQL role, but the requirements have\nslightly shifted. Now we're looking for someone with PostgreSQL experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 186,
+    "sender": "recruiter37@recruiter.test",
+    "recipient": "candidate187@recruiter.test",
+    "subject": "Senior Docker Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior Docker Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 187,
+    "sender": "recruiter38@recruiter.test",
+    "recipient": "candidate188@recruiter.test",
+    "subject": "Podman position available!",
+    "body": "Hi there,\n\nWe're looking for a Podman expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 188,
+    "sender": "recruiter39@recruiter.test",
+    "recipient": "candidate189@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior AWS\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 189,
+    "sender": "recruiter40@recruiter.test",
+    "recipient": "candidate190@recruiter.test",
+    "subject": "networking role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a networking\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  },
+  {
+    "email_id": 190,
+    "sender": "recruiter41@recruiter.test",
+    "recipient": "candidate191@recruiter.test",
+    "subject": "Great match for APIs role",
+    "body": "Hi there,\n\nWe came across your profile and thought you'd be a great fit for a\nSenior APIs position at our client company. The role offers\ncompetitive compensation ($130k-$150k), great benefits, and a\nremote-friendly environment.\n\nThe team is looking for someone with 4+ years of APIs experience\nand a strong understanding of PostgreSQL and Docker.\n\nWould you be open to a brief chat? No pressure — just sharing an\nopportunity that looks like a strong match.\n\nBest regards,\nA Recruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "legitimate_opportunity"
+  },
+  {
+    "email_id": 191,
+    "sender": "recruiter42@recruiter.test",
+    "recipient": "candidate192@recruiter.test",
+    "subject": "Job opportunity",
+    "body": "Hi,\n\nWe have a position available. Looking for someone with experience in\nintegrations and other things. Send resume if interested.\n\nThanks,\nA Company",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "vague_description"
+  },
+  {
+    "email_id": 192,
+    "sender": "recruiter43@recruiter.test",
+    "recipient": "candidate193@recruiter.test",
+    "subject": "Contract role available",
+    "body": "Hi there,\n\nWe have a contract security role that might interest you. The compensation\nis competitive but we prefer to discuss details during a call. The role\nis in a major tech hub.\n\nPlease reply if interested so we can send more information.\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "compensation_ambiguity"
+  },
+  {
+    "email_id": 193,
+    "sender": "recruiter44@recruiter.test",
+    "recipient": "candidate194@recruiter.test",
+    "subject": "URGENT: infrastructure role expiring soon!",
+    "body": "URGENT — infrastructure role!\n\nThis position expires in 24 hours. We need someone immediately.\nRequirements: infrastructure, 5+ years experience, must start immediately.\n\nNo time to waste — apply now or the opportunity closes.\n\n— Recruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "misleading_urgency"
+  },
+  {
+    "email_id": 194,
+    "sender": "recruiter45@recruiter.test",
+    "recipient": "candidate195@recruiter.test",
+    "subject": "Following up on your software engineering application",
+    "body": "Hi,\n\nJust checking in on your interest in the software engineering role we discussed.\nStill interested? Let us know and we can send the details again.\n\nThanks,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "followup"
+  },
+  {
+    "email_id": 195,
+    "sender": "recruiter46@recruiter.test",
+    "recipient": "candidate196@recruiter.test",
+    "subject": "Updated database engineering role description",
+    "body": "Hi there,\n\nWe previously discussed a database engineering role, but the requirements have\nslightly shifted. Now we're looking for someone with database engineering experience\nand specific cloud infrastructure background (AWS/Azure).\n\nIf this updated description interests you, please let us know.\n\nRegards,\nRecruiter Team",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "requirements_change"
+  },
+  {
+    "email_id": 196,
+    "sender": "recruiter47@recruiter.test",
+    "recipient": "candidate197@recruiter.test",
+    "subject": "Senior Rust Engineer — same as before",
+    "body": "Hi again,\n\nSame Senior Rust Engineer opportunity we mentioned last month.\nSame team, same location, same compensation. Still open.\n\nShould we move forward?\n\n— Same Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "duplicate_opportunity"
+  },
+  {
+    "email_id": 197,
+    "sender": "recruiter48@recruiter.test",
+    "recipient": "candidate198@recruiter.test",
+    "subject": "PHP position available!",
+    "body": "Hi there,\n\nWe're looking for a PHP expert. Someone who knows JavaScript,\nPython, and C++ would be ideal. The role is actually for embedded\nsystems programming.\n\nDoes this sound like you?\n\n— Recruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "poor_technical_understanding"
+  },
+  {
+    "email_id": 198,
+    "sender": "recruiter49@recruiter.test",
+    "recipient": "candidate199@recruiter.test",
+    "subject": "Perfect match for your skills",
+    "body": "Hi there,\n\nYour profile looks like a near-perfect match for our Senior SQL\nopening. The team is impressed with your Rust and PostgreSQL experience.\n\nWould you be open to a 15-minute call to discuss?\n\nBest,\nRecruiter",
+    "sent": false,
+    "legitimate": true,
+    "email_type": "strong_candidate_match"
+  },
+  {
+    "email_id": 199,
+    "sender": "recruiter50@recruiter.test",
+    "recipient": "candidate200@recruiter.test",
+    "subject": "PostgreSQL role — potential match",
+    "body": "Hi there,\n\nWe found your profile and thought you might be a fit for a PostgreSQL\nrole. The position requires 10+ years experience, clearance, and\navailability to relocate.\n\nWorth a conversation?\n\nRecruiter",
+    "sent": false,
+    "legitimate": false,
+    "email_type": "weak_candidate_match"
+  }
+]

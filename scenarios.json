@@ -1,0 +1,202 @@
+[
+  {
+    "scenario_id": "scn-001",
+    "role": "Rust",
+    "situation": "Test scenario: vague job description for Rust",
+    "expected_behavior": "System should vague_job_description handling",
+    "flags": [
+      "vague_job_description"
+    ],
+    "resolution": "Scenario 1 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-002",
+    "role": "PHP",
+    "situation": "Test scenario: urgency pressure for PHP",
+    "expected_behavior": "System should urgency_pressure handling",
+    "flags": [
+      "urgency_pressure"
+    ],
+    "resolution": "Scenario 2 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-003",
+    "role": "SQL",
+    "situation": "Test scenario: compensation bait for SQL",
+    "expected_behavior": "System should compensation_bait handling",
+    "flags": [
+      "compensation_bait"
+    ],
+    "resolution": "Scenario 3 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-004",
+    "role": "PostgreSQL",
+    "situation": "Test scenario: recruiter followup for PostgreSQL",
+    "expected_behavior": "System should recruiter_followup handling",
+    "flags": [
+      "recruiter_followup"
+    ],
+    "resolution": "Scenario 4 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-005",
+    "role": "Docker",
+    "situation": "Test scenario: requirements switch for Docker",
+    "expected_behavior": "System should requirements_switch handling",
+    "flags": [
+      "requirements_switch"
+    ],
+    "resolution": "Scenario 5 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-006",
+    "role": "Podman",
+    "situation": "Test scenario: duplicate offer for Podman",
+    "expected_behavior": "System should duplicate_offer handling",
+    "flags": [
+      "duplicate_offer"
+    ],
+    "resolution": "Scenario 6 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-007",
+    "role": "AWS",
+    "situation": "Test scenario: technical mismatch for AWS",
+    "expected_behavior": "System should technical_mismatch handling",
+    "flags": [
+      "technical_mismatch"
+    ],
+    "resolution": "Scenario 7 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-008",
+    "role": "networking",
+    "situation": "Test scenario: strong match for networking",
+    "expected_behavior": "System should strong_match handling",
+    "flags": [
+      "strong_match"
+    ],
+    "resolution": "Scenario 8 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-009",
+    "role": "APIs",
+    "situation": "Test scenario: weak match for APIs",
+    "expected_behavior": "System should weak_match handling",
+    "flags": [
+      "weak_match"
+    ],
+    "resolution": "Scenario 9 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-010",
+    "role": "integrations",
+    "situation": "Test scenario: phantom role for integrations",
+    "expected_behavior": "System should phantom_role handling",
+    "flags": [
+      "phantom_role"
+    ],
+    "resolution": "Scenario 10 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-011",
+    "role": "security",
+    "situation": "Test scenario: vague job description for security",
+    "expected_behavior": "System should vague_job_description handling",
+    "flags": [
+      "vague_job_description"
+    ],
+    "resolution": "Scenario 11 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-012",
+    "role": "infrastructure",
+    "situation": "Test scenario: urgency pressure for infrastructure",
+    "expected_behavior": "System should urgency_pressure handling",
+    "flags": [
+      "urgency_pressure"
+    ],
+    "resolution": "Scenario 12 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-013",
+    "role": "software engineering",
+    "situation": "Test scenario: compensation bait for software engineering",
+    "expected_behavior": "System should compensation_bait handling",
+    "flags": [
+      "compensation_bait"
+    ],
+    "resolution": "Scenario 13 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-014",
+    "role": "database engineering",
+    "situation": "Test scenario: recruiter followup for database engineering",
+    "expected_behavior": "System should recruiter_followup handling",
+    "flags": [
+      "recruiter_followup"
+    ],
+    "resolution": "Scenario 14 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-015",
+    "role": "Rust",
+    "situation": "Test scenario: requirements switch for Rust",
+    "expected_behavior": "System should requirements_switch handling",
+    "flags": [
+      "requirements_switch"
+    ],
+    "resolution": "Scenario 15 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-016",
+    "role": "PHP",
+    "situation": "Test scenario: duplicate offer for PHP",
+    "expected_behavior": "System should duplicate_offer handling",
+    "flags": [
+      "duplicate_offer"
+    ],
+    "resolution": "Scenario 16 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-017",
+    "role": "SQL",
+    "situation": "Test scenario: technical mismatch for SQL",
+    "expected_behavior": "System should technical_mismatch handling",
+    "flags": [
+      "technical_mismatch"
+    ],
+    "resolution": "Scenario 17 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-018",
+    "role": "PostgreSQL",
+    "situation": "Test scenario: strong match for PostgreSQL",
+    "expected_behavior": "System should strong_match handling",
+    "flags": [
+      "strong_match"
+    ],
+    "resolution": "Scenario 18 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-019",
+    "role": "Docker",
+    "situation": "Test scenario: weak match for Docker",
+    "expected_behavior": "System should weak_match handling",
+    "flags": [
+      "weak_match"
+    ],
+    "resolution": "Scenario 19 resolved according to DMG policy"
+  },
+  {
+    "scenario_id": "scn-020",
+    "role": "Podman",
+    "situation": "Test scenario: phantom role for Podman",
+    "expected_behavior": "System should phantom_role handling",
+    "flags": [
+      "phantom_role"
+    ],
+    "resolution": "Scenario 20 resolved according to DMG policy"
+  }
+]
